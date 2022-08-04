@@ -1,0 +1,13 @@
+* MVP List
+
+Moana, an Asana clone, is a work management platform designed to help teams organize, track, and manage their work.
+
+** 1. Hosting on Heroku (0.5 days)
+** 2. account creation, login, and guest/demo login (2 days)
+** 3. Team & Project creation (1.5 days)
+** 4. Task creation (2 days)
+** 5. Comments (.5 days)
+** 6. File attachments (1 days)
+** 7. Notifications page (1 days)
+** 8. Likes (only for comments) (0.5 days)
+** 9. Production README.md
