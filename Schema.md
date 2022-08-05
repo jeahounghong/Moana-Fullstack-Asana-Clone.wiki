@@ -30,11 +30,11 @@
 | `complete`        | boolean   | not null                       |
 | `attached_files`  | string    |                                |  <!-- This will likely be a polymorphic association in a joins table -->
 
-    * index on: project_id
-    * belongs_to: owner (project or task)
-    * has_many: comments
-    * has_many: collaborators, through: task-user pairs
-    * has_many: owners, through: task-owner pairs
+   * index on: project_id
+   * belongs_to: owner (project or task)
+   * has_many: comments
+   * has_many: collaborators, through: task-user pairs
+   * has_many: owners, through: task-owner pairs
 
 ## `comments`
 | column name     | data type | details                        |
