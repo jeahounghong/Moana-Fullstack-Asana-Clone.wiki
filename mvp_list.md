@@ -25,6 +25,7 @@ Moana, an Asana clone, is a work management platform designed to help teams orga
       * Tasks can belong to tasks instead of projects (subtasks), using polymorphic associations
    * Tasks can have multiple owners as well as collaborators
    * Each user will have a "My Tasks" sidebar page which shows the tasks they have to do
+   * Users will be able to create sub-tasks, which will be owned by a task as opposed to a project
   
 
 ## 5. **Comments (.5 days)**
