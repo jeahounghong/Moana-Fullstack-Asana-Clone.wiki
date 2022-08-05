@@ -48,29 +48,20 @@
     - belongs_to: task
 
 
-** Teams **
-    |-----------------|-----------|--------------------------------|
-    | column name     | data type | details                        |
-    |-----------------|-----------|--------------------------------|
-    | id              | integer   | not null, primary key          |
-    |-----------------|-----------|--------------------------------|
-    | name            | string    | not null                       |
-    |-----------------|-----------|--------------------------------|
+## **Teams**
+| column name     | data type | details                        |
+| --------------- |:---------:|:------------------------------:|
+| id              | integer   | not null, primary key          |
+| name            | string    | not null                       |
 
     - has_many: teamMembers, through: TeamUsers
     
-
-
-** TaskUsers **
-    |-----------------|-----------|--------------------------------|
-    | column name     | data type | details                        |
-    |-----------------|-----------|--------------------------------|
-    | id              | integer   | not null, primary key          |
-    |-----------------|-----------|--------------------------------|
-    | task_id         | integer   | not null, foreign key          |
-    |-----------------|-----------|--------------------------------|
-    | user_id         | integer   | not null, foreign key          |
-    |-----------------|-----------|--------------------------------|
+## **TaskUsers**
+| column name     | data type | details                        |
+| --------------- |:---------:|:------------------------------:|
+| id              | integer   | not null, primary key          |
+| task_id         | integer   | not null, foreign key          |
+| user_id         | integer   | not null, foreign key          |
 
     - index on: task_id
     - index on: user_id
