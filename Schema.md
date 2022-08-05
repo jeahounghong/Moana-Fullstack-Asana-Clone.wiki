@@ -18,7 +18,7 @@
     - has_many: teams, throug: team-user pairs
     - has_many: comments
 
-## **Tasks**
+## `Tasks`
 | column name     | data type | details                        |
 | --------------- |:---------:|:------------------------------:|
 | `id`              | integer   | not null, indexed, primary key |
@@ -36,14 +36,14 @@
     - has_many: collaborators, through: task-user pairs
     - has_many: owners, through: task-owner pairs
 
-## **Comments**
+## `Comments`
 | column name     | data type | details                        |
 | --------------- |:---------:|:------------------------------:|
-| id              | integer   | not null, primary key          |
-| author_id       | integer   | not null, indexed, foreign key |
-| task_id         | integer   | not null, indexed, foreign key |
-| body            | string    | not null                       |
-| attached_files  | string    |                                |
+| `id`              | integer   | not null, primary key          |
+| `author_id`       | integer   | not null, indexed, foreign key |
+| `task_id`         | integer   | not null, indexed, foreign key |
+| `body`            | string    | not null                       |
+| `attached_files`  | string    |                                |
 
     - index on: author_id
     - index on: task_id
@@ -52,32 +52,32 @@
     - has_many: likes
 
 
-## **Teams**
+## `Teams`
 | column name     | data type | details                        |
 | --------------- |:---------:|:------------------------------:|
-| id              | integer   | not null, primary key          |
-| name            | string    | not null                       |
+| `id`              | integer   | not null, primary key          |
+| `name`            | string    | not null                       |
 
     - has_many: teamMembers, through: TeamUsers
     - has_many: projects
 
-## **Projects**
+## `Projects`
 | column name     | data type | details                        |
 | --------------- |:---------:|:------------------------------:|
-| id              | integer   | not null, primary key          |
-| team_id         | integer   | not null, foreign key          |
-| title           | string    | not null                       |
+| `id`              | integer   | not null, primary key          |
+| `team_id`         | integer   | not null, foreign key          |
+| `title`           | string    | not null                       |
 
     - belongs_to: team
     - has_many: projects
     - validates uniqueness: { scope: :team, message: "Should be unique projects within teams" }
     
-## **TaskUsers**
+## `TaskUsers`
 | column name     | data type | details                        |
 | --------------- |:---------:|:------------------------------:|
-| id              | integer   | not null, primary key          |
-| task_id         | integer   | not null, foreign key          |
-| user_id         | integer   | not null, foreign key          |
+| `id`              | integer   | not null, primary key          |
+| `task_id`         | integer   | not null, foreign key          |
+| `user_id`         | integer   | not null, foreign key          |
 
     - index on: task_id
     - index on: user_id
