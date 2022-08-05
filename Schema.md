@@ -22,7 +22,8 @@
 | column name     | data type | details                        |
 | --------------- |:---------:|:------------------------------:|
 | id              | integer   | not null, indexed, primary key |
-| project_id      | integer   | indexed, foreign key           | <!-- This should be OPTIONAL -->
+| owner_id        | integer   | not null, indexed, foreign key | <!-- This should be OPTIONAL -->
+| owner_type      | string    | not null                       |
 | title           | string    | not null                       |
 | description     | string    |                                |
 | due_date        | datetime  | not null                       |
@@ -30,7 +31,7 @@
 | attached_files  | string    |                                |  <!-- This will likely be a polymorphic association in a joins table -->
 
     - index on: project_id
-    - belongs_to: project
+    - belongs_to: owner (project or task)
     - has_many: comments
     - has_many: collaborators, through: task-user pairs
     - has_many: owners, through: task-owner pairs
