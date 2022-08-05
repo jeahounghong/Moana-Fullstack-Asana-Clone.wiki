@@ -22,16 +22,18 @@
 | column name     | data type | details                        |
 | --------------- |:---------:|:------------------------------:|
 | id              | integer   | not null, indexed, primary key |
-| owner_id        | integer   | indexed, foreign key           | <!-- This should be OPTIONAL -->
+| project_id      | integer   | indexed, foreign key           | <!-- This should be OPTIONAL -->
 | title           | string    | not null                       |
 | description     | string    |                                |
 | due_date        | datetime  | not null                       |
 | complete        | boolean   | not null                       |
 | attached_files  | string    |                                |  <!-- This will likely be a polymorphic association in a joins table -->
 
-    - index on: id
+    - index on: project_id
+    - belongs_to: project
     - has_many: comments
     - has_many: collaborators, through: task-user pairs
+    - has_many: owners, through: task-owner pairs
 
 ## **Comments**
 | column name     | data type | details                        |
@@ -46,6 +48,7 @@
     - index on: task_id
     - belongs_to: author
     - belongs_to: task
+    - has_many: likes
 
 
 ## **Teams**
@@ -55,6 +58,18 @@
 | name            | string    | not null                       |
 
     - has_many: teamMembers, through: TeamUsers
+    - has_many: projects
+
+## **Projects**
+| column name     | data type | details                        |
+| --------------- |:---------:|:------------------------------:|
+| id              | integer   | not null, primary key          |
+| team_id         | integer   | not null, foreign key          |
+| title           | string    | not null                       |
+
+    - belongs_to: team
+    - has_many: projects
+    - validates uniqueness: { scope: :team, message: "Should be unique projects within teams" }
     
 ## **TaskUsers**
 | column name     | data type | details                        |
@@ -65,7 +80,7 @@
 
     - index on: task_id
     - index on: user_id
-    - belongs_to: task //sdfsdfsd
+    - belongs_to: task
     - belongs_to: user
 
 ** TeamUser **
