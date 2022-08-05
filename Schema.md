@@ -11,12 +11,12 @@
 | `updated_at`      | datetime  | not null                  |
 
 
-    - index on: email, unique: true
-    - index on: session_token, unique: true
-    - has_many: owned_tasks
-    - has_many: tasks, through: task-user pairs
-    - has_many: teams, throug: team-user pairs
-    - has_many: comments
+   * index on: email, unique: true
+   * index on: session_token, unique: true
+   * has_many: owned_tasks
+   * has_many: tasks, through: task-user pairs
+   * has_many: teams, through: team-user pairs
+   * has_many: comments
 
 ## `tasks`
 | column name     | data type | details                        |
@@ -45,11 +45,11 @@
 | `body`            | string    | not null                       |
 | `attached_files`  | string    |                                |
 
-    * index on: author_id
-    * index on: task_id
-    * belongs_to: author
-    * belongs_to: task
-    * has_many: likes
+   * index on: author_id
+   * index on: task_id
+   * belongs_to: author
+   * belongs_to: task
+   * has_many: likes
 
 
 ## `teams`
@@ -58,8 +58,8 @@
 | `id`              | integer   | not null, primary key          |
 | `name`            | string    | not null                       |
 
-    * has_many: teamMembers, through: TeamUsers
-    * has_many: projects
+   * has_many: teamMembers, through: TeamUsers
+   * has_many: projects
 
 ## `projects`
 | column name     | data type | details                        |
@@ -69,9 +69,9 @@
 | `title`           | string    | not null                       |
 | `public`           | boolean    | not null, default: true      |
 
-    * belongs_to: team
-    * has_many: projects
-    * validates uniqueness: { scope: :team, message: "Should be unique projects within teams" }
+   * belongs_to: team
+   * has_many: projects
+   * validates uniqueness: { scope: :team, message: "Should be unique projects within teams" }
     
 ## `task_users`
 | column name     | data type | details                        |
@@ -80,10 +80,10 @@
 | `task_id`         | integer   | not null, foreign key          |
 | `user_id`         | integer   | not null, foreign key          |
 
-    * index on: task_id
-    * index on: user_id
-    * belongs_to: task
-    * belongs_to: user
+   * index on: task_id
+   * index on: user_id
+   * belongs_to: task
+   * belongs_to: user
 
 ## `team_user`
 | column name     | data type | details                        |
@@ -92,7 +92,7 @@
 | `team_id`         | integer   | not null, foreign key          |
 | `user_id`         | integer   | not null, foreign key          |
 
-    * index on: team_id
-    * index on: user_id
-    * belongs_to: team
-    * belongs_to: user
+   * index on: team_id
+   * index on: user_id
+   * belongs_to: team
+   * belongs_to: user
