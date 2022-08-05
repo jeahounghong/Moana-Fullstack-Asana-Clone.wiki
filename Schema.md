@@ -65,7 +65,7 @@
 
     - index on: task_id
     - index on: user_id
-    - belongs_to: task
+    - belongs_to: task //sdfsdfsd
     - belongs_to: user
 
 ** TeamUser **
