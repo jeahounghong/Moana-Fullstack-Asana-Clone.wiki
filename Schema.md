@@ -33,20 +33,14 @@
     - has_many: comments
     - has_many: collaborators, through: task-user pairs
 
-** Comments **
-    |-----------------|-----------|--------------------------------|
-    | column name     | data type | details                        |
-    |-----------------|-----------|--------------------------------|
-    | id              | integer   | not null, primary key          |
-    |-----------------|-----------|--------------------------------|
-    | author_id       | integer   | not null, indexed, foreign key |
-    |-----------------|-----------|--------------------------------|
-    | task_id         | integer   | not null, indexed, foreign key |
-    |-----------------|-----------|--------------------------------|
-    | body            | string    | not null                       |
-    |-----------------|-----------|--------------------------------|
-    | attached_files  | string    |                                |
-    |-----------------|-----------|--------------------------------|
+## **Comments**
+| column name     | data type | details                        |
+| --------------- |:---------:|:------------------------------:|
+| id              | integer   | not null, primary key          |
+| author_id       | integer   | not null, indexed, foreign key |
+| task_id         | integer   | not null, indexed, foreign key |
+| body            | string    | not null                       |
+| attached_files  | string    |                                |
 
     - index on: author_id
     - index on: task_id
