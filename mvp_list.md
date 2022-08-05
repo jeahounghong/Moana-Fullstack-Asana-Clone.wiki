@@ -17,8 +17,29 @@ Moana, an Asana clone, is a work management platform designed to help teams orga
    * Projects will also have project owner(s) and member(s)
 
 ## 4. **Task creation (2 days)**
+   * Users can create tasks with a title, body, due date, attachments, priority, status (done/not done)
+   * Tasks can have collaborators (separate from task owner(s)) for people to follow the task
+   * Anyone who can see a task is able to change the parameters of the task
+   * Tasks will belong to a project, which belongs to a team
+   * Tasks can have multiple owners as well as collaborators
+
 ## 5. **Comments (.5 days)**
+   * Users can comment on all tasks that are viewable to them
+   * Comments can be liked
+   * Comments can have attachments
+
 ## 6. **File attachments (1 days)**
+   * Attachments can be of any file type
+   * PDFs should have an option to view as a modal
+   * File size restrictions of 20mb should be enforced
+
 ## 7. **Notifications page (1 days)**
+   * Users will have a tab to view recent activity on their projects/tasks/tags
+
 ## 8. **Likes (only for comments) (0.5 days)**
-## 9. **Production README.md**
+   * Users can like comments
+
+## 9. **Production README.md (0.5 days)**
+
+## 10. **(BONUS) Tags (1 days)**
+   * For the purposes of populating notifications, users will be able to tag one another in tasks or comments
