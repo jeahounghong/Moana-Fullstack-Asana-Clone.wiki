@@ -19,23 +19,15 @@
     - has_many: comments
 
 ** Tasks **
-    |-----------------|-----------|--------------------------------|
-    | column name     | data type | details                        |
-    |-----------------|-----------|--------------------------------|
-    | id              | integer   | not null, indexed, primary key |
-    |-----------------|-----------|--------------------------------|
-    | owner_id        | integer   | indexed, foreign key           | <!-- This should be OPTIONAL -->
-    |-----------------|-----------|--------------------------------|
-    | title           | string    | not null                       |
-    |-----------------|-----------|--------------------------------|
-    | description     | string    |                                |
-    |-----------------|-----------|--------------------------------|
-    | due_date        | datetime  | not null                       |
-    |-----------------|-----------|--------------------------------|
-    | complete        | boolean   | not null                       |
-    |-----------------|-----------|--------------------------------|
-    | attached_files  | string    |                                |  <!-- This will likely be a polymorphic association in a joins table -->
-    |-----------------|-----------|--------------------------------|
+| column name     | data type | details                        |
+| --------------- |:---------:|:------------------------------:|
+| id              | integer   | not null, indexed, primary key |
+| owner_id        | integer   | indexed, foreign key           | <!-- This should be OPTIONAL -->
+| title           | string    | not null                       |
+| description     | string    |                                |
+| due_date        | datetime  | not null                       |
+| complete        | boolean   | not null                       |
+| attached_files  | string    |                                |  <!-- This will likely be a polymorphic association in a joins table -->
 
     - index on: id
     - has_many: comments
