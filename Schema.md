@@ -30,7 +30,8 @@
 | `complete`        | boolean   | not null                       |
 | `attached_files`  | string    |                                |  <!-- This will likely be a polymorphic association in a joins table -->
 
-   * index on: project_id
+   * index on: `owner_id`
+   * index on: `owner_type`
    * belongs_to: owner (project or task)
    * has_many: comments
    * has_many: collaborators, through: task-user pairs
@@ -58,7 +59,8 @@
 | `id`              | integer   | not null, primary key          |
 | `name`            | string    | not null                       |
 
-   * has_many: teamMembers, through: TeamUsers
+   * has_many: teamMembers, through: `team-users`
+   * has_many: teamOwners, through `team_owners`
    * has_many: projects
 
 ## `projects`
@@ -80,8 +82,8 @@
 | `task_id`         | integer   | not null, foreign key          |
 | `user_id`         | integer   | not null, foreign key          |
 
-   * index on: task_id
-   * index on: user_id
+   * index on: `task_id`
+   * index on: `user_id`
    * belongs_to: task
    * belongs_to: user
 
@@ -92,7 +94,7 @@
 | `team_id`         | integer   | not null, foreign key          |
 | `user_id`         | integer   | not null, foreign key          |
 
-   * index on: team_id
-   * index on: user_id
+   * index on: `team_id`
+   * index on: `user_id`
    * belongs_to: team
    * belongs_to: user
