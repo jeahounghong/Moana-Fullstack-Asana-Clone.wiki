@@ -1,6 +1,6 @@
 # Database Schema
 
-## `Users`
+## `users`
 | column name     | data type | details                   |
 | --------------- |:---------:|:-------------------------:|
 | `id `           | integer   | not null, primary key     |
@@ -18,7 +18,7 @@
     - has_many: teams, throug: team-user pairs
     - has_many: comments
 
-## `Tasks`
+## `tasks`
 | column name     | data type | details                        |
 | --------------- |:---------:|:------------------------------:|
 | `id`              | integer   | not null, indexed, primary key |
@@ -36,7 +36,7 @@
     - has_many: collaborators, through: task-user pairs
     - has_many: owners, through: task-owner pairs
 
-## `Comments`
+## `comments`
 | column name     | data type | details                        |
 | --------------- |:---------:|:------------------------------:|
 | `id`              | integer   | not null, primary key          |
@@ -52,7 +52,7 @@
     - has_many: likes
 
 
-## `Teams`
+## `teams`
 | column name     | data type | details                        |
 | --------------- |:---------:|:------------------------------:|
 | `id`              | integer   | not null, primary key          |
@@ -61,7 +61,7 @@
     - has_many: teamMembers, through: TeamUsers
     - has_many: projects
 
-## `Projects`
+## `projects`
 | column name     | data type | details                        |
 | --------------- |:---------:|:------------------------------:|
 | `id`              | integer   | not null, primary key          |
@@ -72,7 +72,7 @@
     - has_many: projects
     - validates uniqueness: { scope: :team, message: "Should be unique projects within teams" }
     
-## `TaskUsers`
+## `task_users`
 | column name     | data type | details                        |
 | --------------- |:---------:|:------------------------------:|
 | `id`              | integer   | not null, primary key          |
