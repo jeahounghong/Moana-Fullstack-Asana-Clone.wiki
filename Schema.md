@@ -1,6 +1,6 @@
 # Database Schema
 
-**Users**
+## **Users**
 | column name     | data type | details                   |
 | --------------- |:---------:|:-------------------------:|
 | id              | integer   | not null, primary key     |
@@ -18,7 +18,7 @@
     - has_many: teams, throug: team-user pairs
     - has_many: comments
 
-** Tasks **
+## **Tasks**
 | column name     | data type | details                        |
 | --------------- |:---------:|:------------------------------:|
 | id              | integer   | not null, indexed, primary key |
