@@ -84,4 +84,14 @@
     - belongs_to: task
     - belongs_to: user
 
-** TeamUser **
+## `team_user`
+| column name     | data type | details                        |
+| --------------- |:---------:|:------------------------------:|
+| `id`              | integer   | not null, primary key          |
+| `team_id`         | integer   | not null, foreign key          |
+| `user_id`         | integer   | not null, foreign key          |
+
+    - index on: team_id
+    - index on: user_id
+    - belongs_to: team
+    - belongs_to: user
