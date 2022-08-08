@@ -1,3 +1,4 @@
+```
 {
    ui: {
       loading: true/false,
@@ -5,3 +6,4 @@
    }
 
 }
+```
