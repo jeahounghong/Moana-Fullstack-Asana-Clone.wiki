@@ -26,7 +26,7 @@
 | `owner_type`      | string    | not null                       |
 | `title`           | string    | not null                       |
 | `description`     | string    |                                |
-| `due_date`        | datetime  | not null                       |
+| `due_date`        | datetime  |                                |
 | `complete`        | boolean   | not null                       |
 | `attached_files`  | string    |                                |  <!-- This will likely be a polymorphic association in a joins table -->
 
