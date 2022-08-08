@@ -29,6 +29,8 @@
 | `due_date`        | datetime  |                                |
 | `complete`        | boolean   | not null                       |
 | `attached_files`  | string    |                                |  <!-- This will likely be a polymorphic association in a joins table -->
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
    * index on: `owner_id`
    * index on: `owner_type`
@@ -45,6 +47,8 @@
 | `task_id`         | integer   | not null, indexed, foreign key |
 | `body`            | string    | not null                       |
 | `attached_files`  | string    |                                |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
    * index on: author_id
    * index on: task_id
@@ -58,6 +62,8 @@
 | --------------- |:---------:|:------------------------------:|
 | `id`              | integer   | not null, primary key          |
 | `name`            | string    | not null                       |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
    * has_many: teamMembers, through: `team-users`
    * has_many: teamOwners, through `team_owners`
@@ -70,6 +76,8 @@
 | `team_id`         | integer   | not null, foreign key          |
 | `title`           | string    | not null                       |
 | `public`           | boolean    | not null, default: true      |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
    * belongs_to: team
    * has_many: projects
@@ -81,6 +89,8 @@
 | `id`              | integer   | not null, primary key          |
 | `task_id`         | integer   | not null, foreign key          |
 | `user_id`         | integer   | not null, foreign key          |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
    * index on: `task_id`
    * index on: `user_id`
@@ -93,6 +103,8 @@
 | `id`              | integer   | not null, primary key          |
 | `team_id`         | integer   | not null, foreign key          |
 | `user_id`         | integer   | not null, foreign key          |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
    * index on: `team_id`
    * index on: `user_id`
