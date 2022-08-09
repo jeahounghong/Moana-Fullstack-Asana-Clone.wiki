@@ -34,7 +34,7 @@
 
    * index on: `owner_id`
    * index on: `owner_type`
-   * belongs_to: owner (project or task)
+   * belongs_to: owner (project, section, task)
    * has_many: comments
    * has_many: collaborators, through: task-user pairs
    * has_many: owners, through: task-owner pairs
@@ -55,6 +55,19 @@
    * belongs_to: author
    * belongs_to: task
    * has_many: likes
+
+
+## `likes`
+| column name     | data type | details                        |
+| --------------- |:---------:|:------------------------------:|
+| `id`              | integer   | not null, primary key          |
+| `task_id`         | integer   | not null, indexed, foreign key |
+| `liker_id`         | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+   * belongs_to: task
+   * belongs_to: liker
+   * validates_uniqueness_of :user_id, :scope => [:friend_id, :source_id]
 
 
 ## `teams`
