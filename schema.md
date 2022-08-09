@@ -61,13 +61,13 @@
 | column name     | data type | details                        |
 | --------------- |:---------:|:------------------------------:|
 | `id`              | integer   | not null, primary key          |
-| `task_id`         | integer   | not null, indexed, foreign key |
+| `comment_id`         | integer   | not null, indexed, foreign key |
 | `liker_id`         | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
    * belongs_to: task
    * belongs_to: liker
-   * validates_uniqueness_of :user_id, :scope => [:friend_id, :source_id]
+   * validates_uniqueness_of :comment_id, :scope => [:liker_id]
 
 
 ## `teams`
