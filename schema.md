@@ -82,6 +82,19 @@
    * belongs_to: team
    * has_many: projects
    * validates uniqueness: { scope: :team, message: "Should be unique projects within teams" }
+
+## `sections`
+| column name     | data type | details                        |
+| --------------- |:---------:|:------------------------------:|
+| `id`              | integer   | not null, primary key          |
+| `project_id`         | integer   | not null, foreign key          |
+| `title`           | string    | not null                       |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+   * belongs_to: project
+   * has_many: tasks
+   * validates uniqueness: { scope: :project, message: "Should be unique sections within projects" }
     
 ## `task_users`
 | column name     | data type | details                        |
