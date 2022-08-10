@@ -22,10 +22,14 @@
    * `ProjectBoard`
 * `/projects/:projectId/list`
    * `ProjectList`
+      * `TaskItem`
 * `/projects/:projectId/calendar`
    * `ProjectCalendar`
 * `/projects/:projectId/edit`
    * `ProjectForm`
 * `/projects/new`
    * `ProjectForm`
-
+* `/tasks/:taskId`
+   * `TaskShow`
+* `/tasks/new`
+   * `TaskShow`
