@@ -10,8 +10,10 @@
    * `Home`
 * `/tasks`
    * `tasksIndex`
-* `/teams/:teamId`
+* `/teams/:teamId/show`
    * `TeamShow`
+* `/teams/:teamId/calendar`
+   * `TeamCalendar`
 * `/teams/:teamId/edit`
    * `TeamForm`
 * `/teams/new`
