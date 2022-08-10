@@ -18,3 +18,14 @@
    * `TeamForm`
 * `/teams/new`
    * `TeamForm`
+* `/projects/:projectId/board`
+   * `ProjectBoard`
+* `/projects/:projectId/list`
+   * `ProjectList`
+* `/projects/:projectId/calendar`
+   * `ProjectCalendar`
+* `/projects/:projectId/edit`
+   * `ProjectForm`
+* `/projects/new`
+   * `ProjectForm`
+
