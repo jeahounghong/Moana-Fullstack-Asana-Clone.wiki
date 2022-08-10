@@ -2,7 +2,17 @@
 
 * `/`
    * `Splash`
-* `login`
+* `/login`
    * `SessionForm`
-* `signup`
-   * 'SessionForm`
+* `/signup`
+   * `SessionForm`
+* `/home`
+   * `Home`
+* `/tasks`
+   * `tasksIndex`
+* `/teams/:teamId`
+   * `TeamShow`
+* `/teams/:teamId/edit`
+   * 'TeamForm'
+* `/teams/new`
+   * `TeamForm`
