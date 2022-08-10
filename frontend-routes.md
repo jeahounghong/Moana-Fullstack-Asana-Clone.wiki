@@ -13,6 +13,6 @@
 * `/teams/:teamId`
    * `TeamShow`
 * `/teams/:teamId/edit`
-   * 'TeamForm'
+   * `TeamForm`
 * `/teams/new`
    * `TeamForm`
