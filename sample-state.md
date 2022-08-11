@@ -87,7 +87,7 @@
             }
         }
 
-        task-detail: {
+        taskDetail: {
             id: 97,
             owner_id: 56,
             owner_type: 'task',
@@ -130,6 +130,9 @@
     ui: {
        loading: true/false,
        modal: true/false
+    },
+    errors: {
+       login: ["Invalid credentials"]
     },
     session: {currentUserId: 45}
  }
