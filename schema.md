@@ -11,8 +11,8 @@
 | `updated_at`      | datetime  | not null                  |
 
 
-   * index on: email, unique: true
-   * index on: session_token, unique: true
+   * index on: `email`, unique: true
+   * index on: `session_token`, unique: true
    * has_many: owned_tasks
    * has_many: tasks, through: task-user pairs
    * has_many: teams, through: team-user pairs
@@ -50,8 +50,8 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-   * index on: author_id
-   * index on: task_id
+   * index on: `author_id`
+   * index on: `task_id`
    * belongs_to: author
    * belongs_to: task
    * has_many: likes
