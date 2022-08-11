@@ -27,7 +27,7 @@
    * `GET /api/sections/:section_id/tasks` - returns all of a section's tasks
 
 ### `comments`
-   * `GET /api/tasks/:task_id/comments - returns all of a task's comments
+   * `GET /api/tasks/:task_id/comments` - returns all of a task's comments
 
 ### `likes`
    * `GET /api/comments/:comment_id/likes` - returns all of a comment's likes
