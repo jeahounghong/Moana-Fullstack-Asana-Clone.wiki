@@ -128,11 +128,12 @@
 ## `team_user`
 | column name     | data type | details                        |
 | --------------- |:---------:|:------------------------------:|
-| `id`              | integer   | not null, primary key          |
-| `team_id`         | integer   | not null, foreign key          |
-| `user_id`         | integer   | not null, foreign key          |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
+| `id`              | integer   | not null, primary key        |
+| `team_id`         | integer   | not null, foreign key        |
+| `user_id`         | integer   | not null, foreign key        |
+| `owner`           | boolean   | not null, default: false     |
+| `created_at`      | datetime  | not null                     |
+| `updated_at`      | datetime  | not null                     |
 
    * index on: `team_id`
    * index on: `user_id`
