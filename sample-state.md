@@ -45,7 +45,7 @@
                 title: 'Additional Resources',
                 dueDate: null,
                 complete: false,
-            }
+            },
 
             // (35,36,39) Tasks for Field Reports section
             35: {
@@ -55,7 +55,7 @@
                 title: 'Section task #1',
                 dueDate: null,
                 complete: false,
-            }
+            },
             ...
             // (50) Tasks for Inspections
             50: {
@@ -65,7 +65,7 @@
                 title: 'Inspection Task',
                 dueDate: null,
                 complete: false,
-            }
+            },
             // (58,59) Tasks for Email Correspondence
             58: {
                 id: 58,
@@ -74,7 +74,7 @@
                 title: 'Additional Resources',
                 dueDate: 12/08/22,
                 complete: false,
-            }
+            },
             ...
             // sub-tasks
             97: {
@@ -84,7 +84,7 @@
                 title: 'sub-tasks',
                 dueDate: 12/11/22,
                 complete: true
-            }
+            },
         }
 
         taskDetail: {
@@ -107,7 +107,7 @@
                 body: 'Comment 1',
                 attachedFiles: null,
                 likes: [4]
-            }
+            },
             45: {
                 id: 45,
                 authorId: 57,
@@ -115,7 +115,7 @@
                 body: 'Comment 1',
                 attachedFiles: null,
                 likes: []
-            }
+            },
         }
 
         likes: {
@@ -123,10 +123,10 @@
                 id: 4,
                 commentId: 43,
                 likerId: 97
-            }
+            },
         }
 
-    }
+    },
     ui: {
        loading: true/false,
        modal: true/false
