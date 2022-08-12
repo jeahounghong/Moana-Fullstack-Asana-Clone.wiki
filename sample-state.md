@@ -31,8 +31,8 @@
             // tasks 34,56,57,60 are project tasks
             34: {
                 id: 34,
-                owner_id: 105,
-                owner_type: 'project',
+                ownerId: 105,
+                ownerType: 'project',
                 title: 'Field Report Template',
                 dueDate: null,
                 complete: false,
