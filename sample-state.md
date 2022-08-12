@@ -1,6 +1,6 @@
 
 ## Project Show-Page
-```
+```js
 {
     entities: {
        project: {
@@ -34,67 +34,67 @@
                 owner_id: 105,
                 owner_type: 'project',
                 title: 'Field Report Template',
-                due_date: null,
+                dueDate: null,
                 complete: false,
             },
             ... //56,57
             60: {
                 id: 60,
-                owner_id: 105,
-                owner_type: 'project',
+                ownerId: 105,
+                ownerType: 'project',
                 title: 'Additional Resources',
-                due_date: null,
+                dueDate: null,
                 complete: false,
             }
 
             // (35,36,39) Tasks for Field Reports section
             35: {
                 id: 35,
-                owner_id: 41,
-                owner_type: 'section',
+                ownerId: 41,
+                ownerType: 'section',
                 title: 'Section task #1',
-                due_date: null,
+                dueDate: null,
                 complete: false,
             }
             ...
             // (50) Tasks for Inspections
             50: {
                 id: 50,
-                owner_id: 45,
-                owner_type: 'section',
+                ownerId: 45,
+                ownerType: 'section',
                 title: 'Inspection Task',
-                due_date: null,
+                dueDate: null,
                 complete: false,
             }
             // (58,59) Tasks for Email Correspondence
             58: {
                 id: 58,
-                owner_id: 56,
-                owner_type: 'section',
+                ownerId: 56,
+                ownerType: 'section',
                 title: 'Additional Resources',
-                due_date: 12/08/22,
+                dueDate: 12/08/22,
                 complete: false,
             }
             ...
             // sub-tasks
             97: {
                 id: 97,
-                owner_id: 56,
-                owner_type: 'task',
+                ownerId: 56,
+                ownerType: 'task',
                 title: 'sub-tasks',
-                due-date: 12/11/22,
+                dueDate: 12/11/22,
                 complete: true
             }
         }
 
         taskDetail: {
             id: 97,
-            owner_id: 56,
-            owner_type: 'task',
+            ownerId: 56,
+            ownerType: 'task',
             title: 'sub-tasks',
-            due-date: 12/11/22,
+            dueDate: 12/11/22,
             complete: true,
-            attached_file: 'sub-task-file.pdf',
+            attachedFile: 'sub-task-file.pdf',
             comments: [43,45]
         }
 
@@ -102,18 +102,18 @@
             // comments to be shown in a task modal
             43: {
                 id: 43,
-                author_id: 56,
-                task_id: 97,
+                authorId: 56,
+                taskId: 97,
                 body: 'Comment 1',
-                attached_files: null,
+                attachedFiles: null,
                 likes: [4]
             }
             45: {
                 id: 45,
-                author_id: 57,
-                task_id: 97,
+                authorId: 57,
+                taskId: 97,
                 body: 'Comment 1',
-                attached_files: null,
+                attachedFiles: null,
                 likes: []
             }
         }
@@ -121,8 +121,8 @@
         likes: {
             4: {
                 id: 4,
-                comment_id: 43,
-                liker_id: 97
+                commentId: 43,
+                likerId: 97
             }
         }
 
