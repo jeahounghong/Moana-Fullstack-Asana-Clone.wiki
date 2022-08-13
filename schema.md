@@ -117,6 +117,7 @@
 | `id`              | integer   | not null, primary key          |
 | `task_id`         | integer   | not null, foreign key          |
 | `user_id`         | integer   | not null, foreign key          |
+| `owner`         | boolean   | not null.                   |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
