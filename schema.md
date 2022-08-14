@@ -89,12 +89,13 @@
 ## `projects`
 | column name     | data type | details                        |
 | --------------- |:---------:|:------------------------------:|
-| `id`              | integer   | not null, primary key          |
-| `team_id`         | integer   | not null, foreign key          |
-| `title`           | string    | not null                       |
-| `public`           | boolean    | not null, default: true      |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
+| `id`              | integer   | not null, primary key        |
+| `team_id`         | integer   | not null, foreign key        |
+| `title`           | string    | not null                     |
+| `description`     | text      |                              |
+| `public`          | boolean   | not null, default: true      |
+| `created_at`      | datetime  | not null                     |
+| `updated_at`      | datetime  | not null                     |
 
    * `belongs_to team`
    * `has_many sections`
